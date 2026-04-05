@@ -1,0 +1,7 @@
+{
+  "name": "eBay Listing Genie",
+  "description": "Generate catchy product titles, engaging descriptions, and competitive prices for your eBay listings using AI and photos.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
